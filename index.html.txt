@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Associate | EPF · ESIC · सैलरी ऑडिट</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, 'Poppins', sans-serif;
+            background: #fefaf2;
+            color: #121826;
+        }
+
+        /* गोल्डन + नेवी थीम */
+        .navbar, .footer {
+            background: #0a1f2e; /* नेवी */
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .logo h1 {
+            color: #e5b13b; /* गोल्डन */
+            font-size: 1.8rem;
+        }
+
+        .logo p {
+            color: #cbd5e1;
+            font-size: 0.8rem;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #e5b13b;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #0a1f2e, #123a4a);
+            color: white;
+            text-align: center;
+            padding: 3rem 2rem;
+        }
+
+        .hero h1 span {
+            color: #e5b13b;
+        }
+
+        .hero p {
+            max-width: 700px;
+            margin: 1rem auto;
+            font-size: 1.1rem;
+        }
+
+        .btn {
+            background: #e5b13b;
+            color: #0a1f2e;
+            padding: 0.7rem 1.6rem;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            transition: 0.2s;
+        }
+
+        .btn:hover {
+            background: #c99a2c;
+            transform: scale(1.02);
+        }
+
+        .services, .contact-section {
+            max-width: 1200px;
+            margin: 3rem auto;
+            padding: 0 2rem;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            border-left: 5px solid #e5b13b;
+            padding-left: 1rem;
+            margin-bottom: 2rem;
+            color: #0a1f2e;
+        }
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            justify-content: center;
+        }
+
+        .card {
+            background: white;
+            border-radius: 1.5rem;
+            padding: 1.8rem;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            flex: 1 1 250px;
+            text-align: center;
+            border-bottom: 3px solid #e5b13b;
+        }
+
+        .card h3 {
+            color: #0a1f2e;
+            margin: 0.8rem 0;
+        }
+
+        .info-grid {
+            background: white;
+            border-radius: 1.5rem;
+            padding: 1.8rem;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+            margin-top: 1rem;
+        }
+
+        .info-row {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 0.8rem 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .info-label {
+            font-weight: bold;
+            width: 140px;
+            color: #e5b13b;
+        }
+
+        .info-value {
+            flex: 1;
+            color: #1e293b;
+        }
+
+        .footer {
+            justify-content: center;
+            text-align: center;
+            color: #94a3b8;
+            flex-direction: column;
+        }
+
+        @media (max-width: 700px) {
+            .navbar { flex-direction: column; text-align: center; }
+            .info-label { width: 100%; margin-bottom: 5px; }
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">
+        <h1>Royal Associate</h1>
+        <p>EPF · ESIC · सैलरी ऑडिट · डेटा स्पेशलिस्ट</p>
+    </div>
+    <ul class="nav-links">
+        <li><a href="#">होम</a></li>
+        <li><a href="#services">सेवाएँ</a></li>
+        <li><a href="#contact">संपर्क</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <h1>Royal <span>Associate</span></h1>
+    <p>EPF, ESIC, पेरोल, कंपनी डेटा ऑडिट और सैलरी मीडियम मैनेजमेंट — 100% प्रोफेशनल समाधान</p>
+    <a href="#contact" class="btn">संपर्क करें →</a>
+</section>
+
+<div id="services" class="services">
+    <div class="section-title">हमारी प्रमुख सेवाएँ</div>
+    <div class="cards">
+        <div class="card">📄 <h3>EPF कंप्लायंस</h3><p>PF रिटर्न, क्लेम, UAN सपोर्ट</p></div>
+        <div class="card">🏥 <h3>ESIC मैनेजमेंट</h3><p>ESIC रिटर्न, पीकू, मेडिकल सुविधाएँ</p></div>
+        <div class="card">💰 <h3>सैलरी मीडियम</h3><p>पेरोल प्रोसेसिंग, सैलरी स्ट्रक्चर</p></div>
+        <div class="card">📊 <h3>कंपनी डेटा ऑडिट</h3><p>डेटा एनालिसिस, कंप्लायंस ऑडिट, रिपोर्टिंग</p></div>
+    </div>
+</div>
+
+<div id="contact" class="contact-section">
+    <div class="section-title">संपर्क जानकारी</div>
+    <div class="info-grid">
+        <div class="info-row"><div class="info-label">📞 मोबाइल नंबर</div><div class="info-value">9560355826 , 9625817930</div></div>
+        <div class="info-row"><div class="info-label">✉️ ईमेल</div><div class="info-value">pkprince22003@gmail.net</div></div>
+        <div class="info-row"><div class="info-label">📍 कार्यालय पता</div><div class="info-value">B-10, सेक्टर 8, नोएडा (U.P.) 201301</div></div>
+        <div class="info-row"><div class="info-label">🕒 समय</div><div class="info-value">सोम-शनि : सुबह 10AM – शाम 7PM</div></div>
+    </div>
+    <div style="text-align: center; margin-top: 2rem;">
+        <a href="tel:9560355826" class="btn">📞 कॉल करें</a>
+        <a href="mailto:pkprince22003@gmail.net" class="btn" style="background:#0a1f2e; color:#e5b13b; margin-left: 1rem;">✉️ ईमेल भेजें</a>
+    </div>
+</div>
+
+<div class="footer">
+    <p>© 2026 Royal Associate — EPF / ESIC / सैलरी ऑडिट स्पेशलिस्ट</p>
+    <p>📍 बी-10 सेक्टर 8 नोएडा | गोल्डन नेवी प्रीमियम सर्विसेज</p>
+</div>
+
+</body>
+</html>
